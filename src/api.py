@@ -24,12 +24,13 @@ def get_latest_reading():
 
 @router.post("/sensor")
 def post_reading(
-    state: str = Body(..., embed=True)
+    state: str = Body(..., embed=True),
+    moisture_level: float = Body(..., embed=True)
 ):
     if not isinstance(state, str):
         raise HTTPException(status_code=400, detail="Invalid state value")
-    
-    item = {"state": state, "timestamp": utc_now()}
+
+    item = {"state": state, "timestamp": utc_now(), "moisture-level": moisture_level}
     append_reading(item)
     
     return {"ok": True, "saved": item}

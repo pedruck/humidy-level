@@ -40,3 +40,18 @@ def read_state() -> str | None:
     if not readings:
         return None
     return readings[-1].get("state")
+
+def read_moisture_level() -> float | None:
+    """Retorna o último nível de umidade registrado ou None se não houver dados"""
+    db = read_db()
+    readings = db.get("readings", [])
+    if not readings:
+        return None
+    return readings[-1].get("moisture-level")
+
+def get_recent_readings(limit: int = 10) -> list[Dict[str, Any]]:
+    """Retorna as últimas N leituras, ordenadas da mais recente para a mais antiga"""
+    db = read_db()
+    readings = db.get("readings", [])
+    # Retorna as últimas 'limit' leituras em ordem reversa (mais recente primeiro)
+    return readings[-limit:][::-1] if readings else []

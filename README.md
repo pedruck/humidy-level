@@ -44,7 +44,8 @@ POST /api/sensor
 Content-Type: application/json
 
 {
-  "state": "seco"  // "seco" | "bom" | "inundado"
+  "state": "seco",           // "seco" | "bom" | "inundado"
+  "moisture_level": 15.5     // Nível de umidade (0.0 - 100.0)
 }
 ```
 
@@ -54,6 +55,7 @@ Resposta:
   "ok": true,
   "saved": {
     "state": "seco",
+    "moisture-level": 15.5,
     "timestamp": "2024-01-01T12:00:00.000000+00:00"
   }
 }
@@ -79,74 +81,32 @@ Acesse `http://localhost:8000` para ver a interface web que mostra:
 - Botão para atualizar
 - Link para ver dados em JSON
 
-## 🔧 Teste
+## 🧪 Comandos curl para Teste
 
-Execute o script de teste:
+### Testar Estado Seco
 ```bash
-python test_app.py
+curl -X POST http://localhost:8000/api/sensor \
+  -H "Content-Type: application/json" \
+  -d '{"state":"seco", "moisture_level": 15.5}'
 ```
 
-## 📋 Código para ESP32
+### Testar Estado Bom
+```bash
+curl -X POST http://localhost:8000/api/sensor \
+  -H "Content-Type: application/json" \
+  -d '{"state":"bom", "moisture_level": 65.0}'
+```
 
-Exemplo de código Arduino para o ESP32:
+### Testar Estado Inundado
+```bash
+curl -X POST http://localhost:8000/api/sensor \
+  -H "Content-Type: application/json" \
+  -d '{"state":"inundado", "moisture_level": 95.2}'
+```
 
-```cpp
-#include <WiFi.h>
-#include <HTTPClient.h>
-#include <ArduinoJson.h>
-
-const char* ssid = "SEU_WIFI";
-const char* password = "SUA_SENHA";
-const char* serverURL = "http://SEU_SERVER:8000/api/sensor";
-
-void setup() {
-  Serial.begin(115200);
-  WiFi.begin(ssid, password);
-  
-  while (WiFi.status() != WL_CONNECTED) {
-    delay(1000);
-    Serial.println("Conectando ao WiFi...");
-  }
-  Serial.println("WiFi conectado!");
-}
-
-void sendState(String state) {
-  if (WiFi.status() == WL_CONNECTED) {
-    HTTPClient http;
-    http.begin(serverURL);
-    http.addHeader("Content-Type", "application/json");
-    
-    String payload = "{\\"state\\": \\"" + state + "\\"}";
-    
-    int httpResponseCode = http.POST(payload);
-    
-    if (httpResponseCode > 0) {
-      String response = http.getString();
-      Serial.println("Resposta: " + response);
-    } else {
-      Serial.println("Erro na requisição");
-    }
-    
-    http.end();
-  }
-}
-
-void loop() {
-  // Sua lógica do sensor aqui
-  int sensorValue = analogRead(A0); // exemplo
-  
-  String state;
-  if (sensorValue < 300) {
-    state = "seco";
-  } else if (sensorValue > 700) {
-    state = "inundado";
-  } else {
-    state = "bom";
-  }
-  
-  sendState(state);
-  delay(30000); // Enviar a cada 30 segundos
-}
+### Verificar Último Estado
+```bash
+curl http://localhost:8000/api/sensor/latest
 ```
 
 ## 📁 Estrutura do Projeto

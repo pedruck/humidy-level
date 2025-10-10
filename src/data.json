@@ -2,7 +2,1028 @@
   "readings": [
     {
       "state": "seco",
-      "timestamp": "2025-09-19T22:03:51.889584+00:00"
+      "timestamp": "2025-09-19T22:03:51.889584+00:00",
+      "moisture-level": 30.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-08T17:59:42.215240+00:00",
+      "moisture-level": 80.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:38:50.149226+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:38:56.345307+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:02.743463+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:09.313860+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:15.684235+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:21.980048+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:28.208874+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:34.526176+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:40.822811+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:47.059941+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:39:53.330370+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:40:13.956971+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:40:34.393911+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:40:54.663969+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:41:14.964827+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:41:35.242194+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:41:55.517113+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:42:15.786857+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:42:36.058667+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:42:56.426091+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:43:16.680185+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T18:43:37.024641+00:00",
+      "moisture-level": 4095.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T22:06:14.195881+00:00",
+      "moisture-level": 2559.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T22:06:24.791301+00:00",
+      "moisture-level": 2559.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:35:05.429174+00:00",
+      "moisture-level": 2955.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:35:17.735205+00:00",
+      "moisture-level": 2951.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:35:30.044429+00:00",
+      "moisture-level": 2944.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:35:42.233590+00:00",
+      "moisture-level": 2952.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:35:54.458989+00:00",
+      "moisture-level": 2941.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:36:06.786028+00:00",
+      "moisture-level": 2942.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:36:19.087111+00:00",
+      "moisture-level": 2947.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:36:31.322220+00:00",
+      "moisture-level": 2944.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:36:43.675249+00:00",
+      "moisture-level": 2939.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:36:55.908443+00:00",
+      "moisture-level": 2942.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:37:08.187255+00:00",
+      "moisture-level": 2942.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:37:20.566555+00:00",
+      "moisture-level": 2949.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:37:32.972298+00:00",
+      "moisture-level": 2951.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:37:45.327723+00:00",
+      "moisture-level": 2951.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:37:57.524790+00:00",
+      "moisture-level": 2955.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:38:10.294573+00:00",
+      "moisture-level": 2961.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:38:22.602639+00:00",
+      "moisture-level": 2958.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:38:34.980495+00:00",
+      "moisture-level": 2961.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:38:47.390290+00:00",
+      "moisture-level": 2950.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:38:59.595769+00:00",
+      "moisture-level": 2947.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:39:11.962375+00:00",
+      "moisture-level": 2967.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:39:24.171910+00:00",
+      "moisture-level": 2955.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:39:36.719172+00:00",
+      "moisture-level": 2952.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:39:48.953447+00:00",
+      "moisture-level": 2960.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:40:01.487819+00:00",
+      "moisture-level": 2951.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:40:13.738040+00:00",
+      "moisture-level": 2943.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:40:26.223405+00:00",
+      "moisture-level": 2967.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:40:38.878078+00:00",
+      "moisture-level": 2972.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:40:51.212136+00:00",
+      "moisture-level": 2959.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:41:03.472019+00:00",
+      "moisture-level": 2962.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:41:15.893426+00:00",
+      "moisture-level": 2961.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:41:28.415707+00:00",
+      "moisture-level": 2965.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:42:06.328004+00:00",
+      "moisture-level": 40.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:42:18.708019+00:00",
+      "moisture-level": 40.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:42:30.940242+00:00",
+      "moisture-level": 40.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:42:43.307556+00:00",
+      "moisture-level": 40.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:42:55.559431+00:00",
+      "moisture-level": 41.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:43:36.039006+00:00",
+      "moisture-level": 60.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:43:48.369567+00:00",
+      "moisture-level": 60.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:44:00.904139+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:44:13.222015+00:00",
+      "moisture-level": 60.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:44:25.426212+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:44:37.770220+00:00",
+      "moisture-level": 58.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:44:50.009840+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:45:02.538678+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:45:14.783256+00:00",
+      "moisture-level": 60.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:45:27.111112+00:00",
+      "moisture-level": 60.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:45:39.353108+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:45:51.723291+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:46:04.098768+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:46:16.366223+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:46:28.693705+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:46:44.078031+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:46:56.453857+00:00",
+      "moisture-level": 60.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:47:08.713806+00:00",
+      "moisture-level": 55.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:47:21.004377+00:00",
+      "moisture-level": 39.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:47:33.241945+00:00",
+      "moisture-level": 17.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:47:46.094014+00:00",
+      "moisture-level": 27.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:47:58.684174+00:00",
+      "moisture-level": 27.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:48:10.951019+00:00",
+      "moisture-level": 68.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:48:23.289608+00:00",
+      "moisture-level": 59.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:48:35.681508+00:00",
+      "moisture-level": 27.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T23:48:47.901808+00:00",
+      "moisture-level": 1.0
+    },
+    {
+      "state": "seco",
+      "timestamp": "2025-10-09T23:49:00.254472+00:00",
+      "moisture-level": 1.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:49:12.499352+00:00",
+      "moisture-level": 13.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:49:24.801239+00:00",
+      "moisture-level": 22.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:49:37.039591+00:00",
+      "moisture-level": 33.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:49:49.225062+00:00",
+      "moisture-level": 25.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:50:01.449919+00:00",
+      "moisture-level": 54.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:50:13.740872+00:00",
+      "moisture-level": 117.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:50:26.197523+00:00",
+      "moisture-level": 117.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:50:38.551457+00:00",
+      "moisture-level": 116.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:50:50.951363+00:00",
+      "moisture-level": 116.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:51:03.167395+00:00",
+      "moisture-level": 116.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:51:15.501942+00:00",
+      "moisture-level": 115.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:51:27.786232+00:00",
+      "moisture-level": 115.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:51:43.248470+00:00",
+      "moisture-level": 115.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:51:55.480083+00:00",
+      "moisture-level": 115.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:52:07.871626+00:00",
+      "moisture-level": 115.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:52:39.908121+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:52:52.289664+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:53:04.698853+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:53:16.929271+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:53:29.255512+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:53:41.478067+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:53:53.811239+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:54:06.094610+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:54:18.428421+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:54:31.191788+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:54:43.467797+00:00",
+      "moisture-level": 99.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:54:55.894545+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:55:08.441562+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:55:20.779135+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:55:32.980276+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:55:45.738635+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:55:58.168798+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:56:10.547861+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:56:22.742321+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:56:34.917974+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:56:47.999407+00:00",
+      "moisture-level": 98.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:57:00.338006+00:00",
+      "moisture-level": 97.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:57:12.819213+00:00",
+      "moisture-level": 85.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:57:25.059259+00:00",
+      "moisture-level": 51.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:57:37.395539+00:00",
+      "moisture-level": 66.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:57:49.647537+00:00",
+      "moisture-level": 67.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:58:02.038441+00:00",
+      "moisture-level": 78.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:58:17.541970+00:00",
+      "moisture-level": 108.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:58:29.914466+00:00",
+      "moisture-level": 115.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:58:42.229315+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:58:54.440080+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:59:06.616646+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:59:18.991957+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:59:31.178121+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:59:43.353701+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-09T23:59:55.583098+00:00",
+      "moisture-level": 114.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:00:07.934098+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:00:20.148347+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:00:32.325027+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:00:44.686147+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:00:56.879182+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:01:09.143631+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:01:21.451146+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:01:33.739211+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:01:45.962722+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:01:58.823354+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:02:11.219668+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:02:23.612324+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:02:35.848357+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:02:48.324024+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:03:00.676526+00:00",
+      "moisture-level": 113.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:03:12.923087+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:03:25.288145+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:03:37.662629+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:03:50.037418+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:04:02.441758+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:04:14.646074+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:04:27.187487+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:04:39.453894+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:04:51.782298+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:05:04.002933+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:05:16.199043+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:05:28.551086+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:05:40.764410+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:05:53.119285+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:06:05.438123+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:06:17.884317+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:06:30.118497+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:06:42.481309+00:00",
+      "moisture-level": 111.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:06:54.748409+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:07:07.068715+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:07:19.268565+00:00",
+      "moisture-level": 111.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:07:31.635829+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:07:43.838929+00:00",
+      "moisture-level": 111.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:07:56.047868+00:00",
+      "moisture-level": 112.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:08:08.593743+00:00",
+      "moisture-level": 111.0
+    },
+    {
+      "state": "bom",
+      "timestamp": "2025-10-10T00:08:20.821507+00:00",
+      "moisture-level": 111.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:08:54.409304+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:09:06.899743+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:09:19.090142+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:09:31.564498+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:09:43.751260+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:09:56.119642+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:10:08.342500+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:10:20.551022+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:10:32.879325+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:10:45.105331+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:10:57.458141+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:11:09.680756+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:11:21.873341+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:11:34.216346+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:11:46.440964+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:11:58.803861+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:12:11.023772+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:12:23.392490+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:12:35.583540+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T00:23:07.924961+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T01:49:48.294374+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T01:59:51.129824+00:00",
+      "moisture-level": 100.0
+    },
+    {
+      "state": "inundado",
+      "timestamp": "2025-10-10T02:09:53.572635+00:00",
+      "moisture-level": 100.0
     }
   ]
 }

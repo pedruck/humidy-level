@@ -4,17 +4,30 @@
   <meta charset="utf-8">
   <title>Estado da Planta</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2316a34a'/><path d='M16 8c-2 0-4 1-4 3v6c0 4 2 6 4 6s4-2 4-6v-6c0-2-2-3-4-3z' fill='%23ffffff'/><path d='M16 23c-1 0-2 1-2 2s1 2 2 2 2-1 2-2-1-2-2-2z' fill='%23ffffff'/><path d='M12 15h8v2h-8z' fill='%2316a34a'/></svg>" type="image/svg+xml">
   <style>
     :root { --seco:#dc2626; --bom:#16a34a; --inundado:#2563eb; --muted:#6b7280; }
     body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 24px; display:grid; place-items:center; }
     .card { border:1px solid #e5e7eb; border-radius:16px; padding:24px 28px; min-width: 320px; text-align:center; }
     .badge { display:inline-block; padding:10px 18px; border-radius:999px; color:#fff; font-size:1.25rem; font-weight:700; }
+    
     .seco { background: var(--seco); }
     .bom { background: var(--bom); }
     .inundado { background: var(--inundado); }
     .muted { color: var(--muted); }
     button { margin-top: 14px; padding: 8px 12px; border-radius: 8px; border: 1px solid #d1d5db; cursor: pointer; }
     button:hover { background: #f3f4f6; }
+    
+    /* Estilos do Histórico */
+    .history-section { margin-top: 24px; text-align: left; }
+    .history-section h2 { margin-bottom: 12px; text-align: center; color: #374151; font-size: 1.1rem; }
+    .history-list { max-height: 200px; overflow-y: auto; border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px; }
+    .history-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; border-bottom: 1px solid #f3f4f6; }
+    .history-item:last-child { border-bottom: none; }
+    .history-badge { padding: 4px 8px; border-radius: 12px; color: white; font-size: 0.8rem; font-weight: 600; }
+    .history-time { font-size: 0.8rem; color: var(--muted); font-family: monospace; }
+    .moisture-level { font-size: 0.8rem; color: #059669; font-weight: 600; background: #ecfdf5; padding: 2px 6px; border-radius: 6px; }
+    .no-history { text-align: center; padding: 20px; }
   </style>
 </head>
 <body>
@@ -22,6 +35,11 @@
     <h1>Estado da Planta</h1>
     {% if state %}
       <div class="badge {{ state }}">{{ state|capitalize }}</div>
+      {% if moisture_level %}
+        <p style="margin-top:8px; font-size:1rem; color:#059669; font-weight:600; background:#ecfdf5; display:inline-block; padding:4px 10px; border-radius:8px;">
+          Nível de Umidade: {{ moisture_level }}%
+        </p>
+      {% endif %}
     {% else %}
       <p class="muted">Sem dados ainda. Faça um POST para <code>/api/sensor</code> com <code>{"state":"seco|bom|inundado"}</code>.</p>
     {% endif %}
@@ -29,6 +47,27 @@
       <button onclick="location.reload()">Atualizar</button>
       <a href="/api/sensor/latest" style="margin-left:8px">Ver JSON</a>
     </div>
+    
+    <div class="history-section">
+      <h2>Histórico Recente</h2>
+      {% if history %}
+      <div class="history-list">
+        {% for reading in history %}
+        <div class="history-item">
+          <span class="history-badge {{ reading.state }}">{{ reading.state|capitalize }}</span>
+          <span class="history-time">{{ reading.timestamp|format_time }}</span>
+          <span class="moisture-level">{{ reading['moisture-level'] }}%</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="no-history">
+        <p class="muted">Nenhum histórico disponível ainda.</p>
+      </div>
+      {% endif %}
+    </div>
+    
   </div>
+  
 </body>
 </html>

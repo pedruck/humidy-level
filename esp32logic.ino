@@ -4,25 +4,43 @@
 #include <ArduinoJson.h>
 
 #define LED_BUILTIN 2
-#define INPUT_SIGNAL 5
+#define INPUT_SIGNAL 32
+#define MODULE_VCC 25
 
-const char* ssid = "DW Corp LTDA";
-const char* password = "zAKXhLztxT";
+const char* ssid = "---";
+const char* password = "----";
 
 
-const char* serverURL = "http://127.0.0.1:8000/api/sensor";
+const char* serverURL = "http://----:8000/api/sensor";
   
 bool lastState = false;
 unsigned long lastReadTime = 0;
 const unsigned long READ_INTERVAL = 1000;  
 const unsigned long POST_INTERVAL = 30000; 
 unsigned long lastPostTime = 0;
+int sum = 0;
+int LastCalculatedValue = 0;
+int MoisturePercentage = 0;
 
 void setup()
 {
-  pinMode(INPUT_SIGNAL, INPUT);
+  Serial.begin(9600);
+  analogReadResolution(12);
+  analogSetPinAttenuation(INPUT_SIGNAL, ADC_11db);
+ // pinMode(INPUT_SIGNAL, INPUT);
   pinMode(LED_BUILTIN, OUTPUT);
-  Serial.begin(115200);
+  pinMode(MODULE_VCC, OUTPUT);
+
+
+  digitalWrite(MODULE_VCC, HIGH);
+  delay(100);
+  LastCalculatedValue = analogRead(INPUT_SIGNAL);
+  delay(100);
+  digitalWrite(MODULE_VCC, LOW);
+
+
+
+  
 
   Serial.println("Conectando ao WiFi...");
   WiFi.begin(ssid, password);
@@ -37,27 +55,67 @@ void setup()
   Serial.print("IP: ");
   Serial.println(WiFi.localIP());
   
-  // Teste inicial de conectividade
+  
   testConnection();
 }
 
 void loop()
 {
-
-  if (digitalRead(INPUT_SIGNAL) == HIGH)
+  sum = 0;
+  for (int i = 0; i < 10; i++)
   {
-    digitalWrite(LED_BUILTIN, HIGH);
-    sendSensorData("seco");
-   // Serial.println("Sinal Alto em D5");
+    digitalWrite(MODULE_VCC, HIGH);
+    delay(100);
+    sum += analogRead(INPUT_SIGNAL);
+    delay(100);
+    digitalWrite(MODULE_VCC, LOW);
+    delay(60000);
+    Serial.println(sum);
+    Serial.println(LastCalculatedValue);
   }
-  else
+  LastCalculatedValue = sum/10;
+
+  MoisturePercentage = map(LastCalculatedValue, 1880, 4096, 100, 0);
+  if (MoisturePercentage > 100)
   {
-    digitalWrite(LED_BUILTIN, LOW);
-    sendSensorData("bom");
-    //Serial.println("Sinal Baixo em D5");
+    MoisturePercentage = 100;
   }
 
-  delay(1000);
+  
+      if (LastCalculatedValue > 3900)
+      {
+        digitalWrite(LED_BUILTIN, HIGH);
+        sendSensorData("seco", MoisturePercentage);
+      }
+      else if (LastCalculatedValue > 1800)
+      {
+        digitalWrite(LED_BUILTIN, LOW);
+        sendSensorData("bom", MoisturePercentage);
+      }
+      else
+      {
+        digitalWrite(LED_BUILTIN, LOW);
+        sendSensorData("inundado", MoisturePercentage);
+      }
+ 
+
+
+  
+
+ // if (analogRead(INPUT_SIGNAL) >= 4000)
+//  {
+ //   digitalWrite(LED_BUILTIN, HIGH);
+ //   sendSensorData("seco", analogRead(INPUT_SIGNAL));
+ //   Serial.println(analogRead(INPUT_SIGNAL));
+ // }
+ // else
+ // {
+//    digitalWrite(LED_BUILTIN, LOW);
+ //   sendSensorData("bom", analogRead(INPUT_SIGNAL));
+ //   Serial.println(analogRead(INPUT_SIGNAL));
+ // }
+
+
   
 }
 
@@ -72,7 +130,7 @@ String determineState(bool pinHigh) {
   // pode usar sensor analógico ou múltiplos pinos digitais
 }
 
-void sendSensorData(String state) {
+void sendSensorData(String state, int moisture_level) {
   if (WiFi.status() == WL_CONNECTED) {
     HTTPClient http;
     http.begin(serverURL);
@@ -81,6 +139,7 @@ void sendSensorData(String state) {
     // Criar JSON payload
     DynamicJsonDocument doc(200);
     doc["state"] = state;
+    doc["moisture_level"] = moisture_level;
     
     String jsonString;
     serializeJson(doc, jsonString);
@@ -113,7 +172,7 @@ void testConnection() {
   Serial.println("Testando conexão com o servidor...");
   
   HTTPClient http;
-  http.begin("http://SEU_IP:8000/api/health");  // Substitua SEU_IP
+  http.begin("http://----:8000/api/health");  // Substitua SEU_IP
   
   int httpResponseCode = http.GET();
   
@@ -144,3 +203,4 @@ void reconnectWiFi() {
     Serial.println("Falha ao reconectar WiFi");
   }
 }
+
